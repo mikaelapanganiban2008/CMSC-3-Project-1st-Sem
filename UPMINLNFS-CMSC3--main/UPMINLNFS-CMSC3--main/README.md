@@ -1,1 +1,0 @@
-i thenk tafus na
