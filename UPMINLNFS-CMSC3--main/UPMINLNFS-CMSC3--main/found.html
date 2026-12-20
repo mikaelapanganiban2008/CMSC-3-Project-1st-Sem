@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Found Items | Lost & Found System</title>
+    <link rel="stylesheet" href="stylepart4.css">
+</head>
+<body>
+
+    <!-- Header Nav bar -->
+    <header>
+        <div class="logo-container">
+            <img src="images/Logo.png" alt="Lost & Found Logo" class="header-logo">
+        </div>
+        <nav>
+            <a href="homepage.html">Home</a>
+            <a href="lost.html">Lost</a>
+            <a href="found.html" aria-current="page">Found</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+        <div class="nav-buttons">
+            <img src="images/Search_1.png" alt="Search Button" class="search-icon-large">
+        </div>
+    </header>
+
+    <hr class="hrstyle">
+
+    <!-- Page Hero: title, search and category buttons -->
+    <section class="page-hero">
+        <div class="page-intro">
+            <h1 class="page-title">Looking For Yours?<br>Here’s What We Found.</h1>
+        </div>
+
+        <form class="search-bar" action="#" method="get" role="search">
+            <div class="search-input-wrapper">
+                <img src="images/Search_2.png" alt="" class="icon">
+                <input type="text" name="q" placeholder="Search for an item (e.g. water bottle, phone, backpack...)" aria-label="Search for an item">
+            </div>
+            <button type="submit" class="btn btn-filled search-btn">Search Items</button>
+        </form>
+
+        <div class="chip-row">
+            <button type="button" class="chip"><img src="images/Laptop.png" alt="" class="icon"> Electronics</button>
+            <button type="button" class="chip"><img src="images/Wallet.png" alt="" class="icon"> Wallets</button>
+            <button type="button" class="chip"><img src="images/Bottle.png" alt="" class="icon"> Water Containers</button>
+            <button type="button" class="chip"><img src="images/Clothing.png" alt="" class="icon"> Clothing</button>
+            <button type="button" class="chip"><img src="images/Ellipsis.png" alt="" class="icon"> Others</button>
+        </div>
+    </section>
+
+    <!-- Found Items Listing (filtered by location with CSS only) -->
+    <section class="section-container items-section">
+        <input type="radio" name="location-filter" id="filter-all" class="filter-radio" checked>
+        <input type="radio" name="location-filter" id="filter-som" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-csm" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-chss" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-library" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-carim" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-ebl" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-kali" class="filter-radio">
+        <input type="radio" name="location-filter" id="filter-sport" class="filter-radio">
+
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">FOUND ITEMS</span>
+                <h2 class="section-title">Waiting To Be Claimed</h2>
+            </div>
+        </div>
+
+        <div class="chip-row">
+            <label for="filter-all" class="chip">All</label>
+            <label for="filter-som" class="chip">SOM</label>
+            <label for="filter-csm" class="chip">CSM</label>
+            <label for="filter-chss" class="chip">CHSS</label>
+            <label for="filter-library" class="chip">Library</label>
+            <label for="filter-carim" class="chip">CARIM</label>
+            <label for="filter-ebl" class="chip">EBL</label>
+            <label for="filter-kali" class="chip">Kalimudan</label>
+            <label for="filter-sport" class="chip">Sports Complex</label>
+        </div>
+
+        <div class="items-grid">
+            <div class="item-card" data-category="som">
+                <img src="images/Item_4.png" alt="Black Glasses" class="item-image">
+                <div class="item-name">Black Glasses</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> SOM</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-22</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="library">
+                <img src="images/Item_7.png" alt="Samsung Smartphone" class="item-image">
+                <div class="item-name">Samsung Smartphone</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> Library</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-22</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="library">
+                <img src="images/Item_8.png" alt="Black Headphones" class="item-image">
+                <div class="item-name">Black Headphones</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> Library</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-22</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="carim">
+                <img src="images/Item_9.png" alt="Gold Keys" class="item-image">
+                <div class="item-name">Gold Keys</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> CARIM</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-21</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="ebl">
+                <img src="images/Item_10.png" alt="Black Wallet" class="item-image">
+                <div class="item-name">Black Wallet</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> EBL</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-20</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="chss">
+                <img src="images/Item_11.png" alt="Pink Hand Fan" class="item-image">
+                <div class="item-name">Pink Hand Fan</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> CHSS</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-22</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="kalimudan">
+                <img src="images/Item_13.png" alt="Blue Hoodie" class="item-image">
+                <div class="item-name">Blue Hoodie</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> Kalimudan</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-19</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+
+            <div class="item-card" data-category="sports-complex">
+                <img src="images/Item_14.png" alt="Gray Running Shoes" class="item-image">
+                <div class="item-name">Gray Running Shoes</div>
+                <div class="item-meta"><img src="images/Location.png" alt="" class="icon"> Sports Complex</div>
+                <div class="item-meta"><img src="images/Calendar.png" alt="" class="icon"> Found 2026-05-18</div>
+                <button type="button" class="btn btn-filled">Claim this item</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section-->
+    <section class="footer">
+        <div class="footer-col logo-col">
+            <div class="footer-logo-wrapper">
+                <div class="footer-logo-box">
+                    <img src="images/Logo.png" alt="Lost & Found Logo" class="footer-logo-img">
+                </div>
+                <div class="footer-logo-text">
+                    <div class="footer-brand-title">Lost & Found System</div>
+                    <p>Helping lost belongings find their way home.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-group">
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="homepage.html">Home</a>
+                <a href="lost.html">Lost</a>
+                <a href="found.html">Found</a>
+                <a href="profile.html">Profile</a>
+            </div>
+            <div class="footer-report">
+                <h3>Get Involved</h3>
+                <a href="reportLost.html">Report Lost</a>
+                <a href="reportFound.html">Report Found</a>
+                <a href="#">Help & Support</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer-bottom">
+        <div class="bottom-reminder">
+            <p>Please verify ownership before returning or claiming an item.</p>
+        </div>
+        <hr>
+        <div class="bottom-copyright">
+            <p>&copy; 2026 Lost & Found System. All rights reserved.</p>
+        </div>
+    </section>
+
+</body>
+</html>

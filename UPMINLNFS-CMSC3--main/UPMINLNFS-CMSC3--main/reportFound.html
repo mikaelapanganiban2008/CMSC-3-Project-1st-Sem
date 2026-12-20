@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a Lost Item | Lost & Found System</title>
+    <link rel="stylesheet" href="stylepart4.css">
+</head>
+<body>
+
+    <!-- Header Nav bar -->
+    <header>
+        <div class="logo-container">
+            <img src="images/Logo.png" alt="Lost & Found Logo" class="header-logo">
+        </div>
+        <nav>
+            <a href="homepage.html">Home</a>
+            <a href="lost.html">Lost</a>
+            <a href="found.html">Found</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+        <div class="nav-buttons">
+            <img src="images/Search_1.png" alt="Search Button" class="search-icon-large">
+        </div>
+    </header>
+
+    <hr class="hrstyle">
+
+    <!-- Page Hero: title -->
+    <section class="page-hero">
+        <div class="page-intro">
+            <h1 class="page-title">Report Found Item</h1>
+            <p>Provide the details of the item you’ve found.</p>
+        </div>
+    </section>
+
+    <!-- Report Form -->
+    <section class="section-container items-section">
+        <form class="form-card" action="#" method="post">
+
+            <div class="search-header">
+                <img src="images/Search_2.png" alt="" class="search-icon-small">
+                <h2>Item Information</h2>
+            </div>
+            <div class="form-grid">
+                <div class="form-field">
+                    <label for="item-name">Item Name</label>
+                    <input type="text" id="item-name" name="item-name" class="search-dropdown" placeholder="e.g. Black Backpack" required>
+                </div>
+                <div class="form-field">
+                    <label for="category">Category</label>
+                    <select id="category" name="category" class="search-dropdown" required>
+                        <option value="">Select a category</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="water-containers">Water Containers</option>
+                        <option value="wallets">Wallets</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="footwear">Footwear</option>
+                        <option value="bags">Bags</option>
+                        <option value="books">Books</option>
+                        <option value="accessories">Accessories</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="search-header">
+                <img src="images/Calendar.png" alt="" class="search-icon-small">
+                <h2>Found Item Details</h2>
+            </div>
+            <div class="form-grid">
+                <div class="form-field">
+                    <label for="date-found">Date Found</label>
+                    <input type="date" id="date-found" name="date-found" class="search-dropdown" required>
+                </div>
+                <div class="form-field">
+                    <label for="found-location">Found Location</label>
+                    <input type="text" id="found-location" name="found-location" class="search-dropdown" placeholder="e.g. Library, CSM, CHSS, SOM" required>
+                </div>
+                <div class="form-field form-field-wide">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" class="search-dropdown" placeholder="Provide a detailed description of the found item" required></textarea>
+                </div>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-section">
+                    <div class="search-header">
+                        <img src="images/Image.png" alt="" class="search-icon-small">
+                        <h2>Upload Image</h2>
+                    </div>
+                    <div class="upload-image">
+                        <input type="file" id="item-image" name="item-image" accept="image/png, image/jpeg">
+                        <label for="item-image" class="upload-label">
+                            <span class="upload-icon">+</span>
+                            <span class="upload-title">Upload an Image</span>
+                            <span class="upload-hint">Click to browse your files</span>
+                            <span class="upload-hint">PNG, JPG, JPEG</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <div class="search-header">
+                        <img src="images/Mail.png" alt="" class="search-icon-small">
+                        <h2>Contact Information</h2>
+                    </div>
+                    <div class="form-field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="search-dropdown" placeholder="you@gmail.com" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="search-dropdown" placeholder="e.g. 09123456786">
+                    </div>
+                </div>
+            </div>
+
+            <div class="oble-buttons">
+                <button type="submit" class="btn btn-filled">Send Report</button>
+                <button type="reset" class="btn btn-outline">Reset Form</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Footer Section-->
+    <section class="footer">
+        <div class="footer-col logo-col">
+            <div class="footer-logo-wrapper">
+                <div class="footer-logo-box">
+                    <img src="images/Logo.png" alt="Lost & Found Logo" class="footer-logo-img">
+                </div>
+                <div class="footer-logo-text">
+                    <div class="footer-brand-title">Lost & Found System</div>
+                    <p>Helping lost belongings find their way home.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-group">
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="lost.html">Lost</a>
+                <a href="found.html">Found</a>
+                <a href="profile.html">Profile</a>
+            </div>
+            <div class="footer-report">
+                <h3>Get Involved</h3>
+                <a href="reportLost.html">Report Lost</a>
+                <a href="reportFound.html">Report Found</a>
+                <a href="#">Help & Support</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer-bottom">
+        <div class="bottom-reminder">
+            <p>Please verify ownership before returning or claiming an item.</p>
+        </div>
+        <hr>
+        <div class="bottom-copyright">
+            <p>&copy; 2026 Lost & Found System. All rights reserved.</p>
+        </div>
+    </section>
+
+</body>
+</html>
